@@ -1,3 +1,17 @@
+## Play/Pause on Scroll
+
+Mỗi video được gắn một ref và theo dõi bằng `IntersectionObserver` trong hook `useVideoAutoPlay`. Khi video nằm trong vùng nhìn của người dùng (threshold `0.7`), hook sẽ gọi `video.play()` để tự động phát; nếu video trượt ra khỏi vùng nhìn, hook sẽ gọi `video.pause()` để dừng. Logic này giúp feed cuộn dọc tự động điều khiển phát/dừng từng video khi người dùng di chuyển giữa các card.
+
+
+
+
+
+
+
+
+
+
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
@@ -19,6 +33,8 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to see the
 You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+
+
 
 ## Learn More
 
